@@ -1,0 +1,34 @@
+Leerdoel 2.1 Interview een belanghebbende (eindgebruiker of opdrachtgever)
+Leerdoel 2.1 Leg functionele systeemeisen vast met acceptatiecriteria (per user story)
+Leerdoel 2.1 Maak user stories volgens INVEST-richtlijnen
+Leerdoel 2.1 Analyseer het interview: doelen, gedrag en wensen van gebruiker
+Leerdoel 2.2 Analyseer wie de gebruiker is (doelgroep, persona)
+Leerdoel 2.2 Achterhaal hun behoeftes en doelen via interview of validatie
+Leerdoel 2.2 Maak persona + scenario op basis van analyse
+Leerdoel 2.3  Maak flowchart, scenario en wireframes
+Leerdoel 2.3 Ontwerp gebruikersinterface op basis van persona + gebruikersdoelen
+Leerdoel 2.3 Pas UX/UI guidelines toe (consistentie met bestaande systemen)
+Leerdoel 2.4  Bouw de gebruikersinterface volgens je ontwerp
+Leerdoel 2.4 Maak screenshots van de UI
+Leerdoel 2.4 Test de interface en documenteer de resultaten
+Leerdoel 2.5 Kies testpersonen en onderbouw je keuze
+Leerdoel 2.5  Maak een testplan met doelen
+Leerdoel 2.5  Voer usability test uit + verwerk observaties, conclusies en ontwerpbeslissingen
+Leerdoel 2.6 Maak sequentiediagram, componentendiagram, klassendiagram en eventueel ERD/DFD
+Leerdoel 2.6 Laat deze kloppen met de uiteindelijke code
+Leerdoel 2.7 Bouw fullstack app (client/server) met REST API
+Leerdoel 2.7 Gebruik OOP of functioneel programmeren
+Leerdoel 2.7 Houd rekening met security (SQL-injection etc.)
+Leerdoel 2.7  Test (unit/integratie) en documenteer dat
+Leerdoel 2.7 Code beschikbaar stellen op GitHub met README en bouwinstructies
+Leerdoel 2.8 Voer Scrum meetings uit (planning, review, retro)
+Leerdoel 2.8 Maak artefacten: product backlog, sprint backlog, DoD
+Leerdoel 2.8 Licht je eigen rol in het team toe + Scrum rollen
+Leerdoel 2.8  Beschrijf de Agile aanpak (voordelen/nadelen)
+Leerdoel 2.9 Plan sprint met DEEP backlog, DoR, taken en epics
+Leerdoel 2.9 Werk cross-functioneel en reflecteer op je samenwerking
+Leerdoel 2.9 Beheer technische schuld + schrijf opleversprint
+leerdoel 2.10 Samenwerken en afspraken maken met team
+Leerdoel 2.10  Communiceren over voortgang
+Leerdoel 2.10 Kritisch en probleemoplossend werken
+Leerdoel 2.10 Reflecteren op eigen rol en keuzes in project
