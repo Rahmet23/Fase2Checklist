@@ -1,5 +1,3 @@
-# todo_gui_ctk.py
-# Moderne To-Do app met customtkinter (donkerblauw thema + afgeronde hoeken)
 import os
 import tkinter as tk
 import customtkinter as ctk
@@ -248,3 +246,4 @@ class TodoApp(ctk.CTk):
 if __name__ == "__main__":
     app = TodoApp()
     app.mainloop()
+
